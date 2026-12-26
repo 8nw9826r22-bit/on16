@@ -1,0 +1,424 @@
+{
+ "beetle": {
+  "statics": [
+   [
+    "Mass with driver and half a tank",
+    872,
+    "kg"
+   ],
+   [
+    "Weight on the front wheels",
+    40.7,
+    "%"
+   ],
+   [
+    "Centre of gravity height",
+    0.51,
+    "m"
+   ],
+   [
+    "Peak power delivered",
+    44,
+    "PS"
+   ],
+   [
+    "at engine speed",
+    3850,
+    "rpm"
+   ],
+   [
+    "Peak torque delivered",
+    100,
+    "N m"
+   ],
+   [
+    "at engine speed ",
+    2090,
+    "rpm"
+   ],
+   [
+    "Power to weight",
+    51,
+    "PS/tonne"
+   ],
+   [
+    "Overall ratio, first gear",
+    15.67,
+    ":1"
+   ],
+   [
+    "Overall ratio, top gear",
+    3.67,
+    ":1"
+   ],
+   [
+    "Road speed per 1000 rpm in top",
+    19.7,
+    "mph"
+   ],
+   [
+    "Drag area, Cd x A",
+    0.874,
+    "m²"
+   ],
+   [
+    "Drag at 100 mph",
+    1048,
+    "N"
+   ],
+   [
+    "Lift at 100 mph",
+    1186,
+    "N"
+   ],
+   [
+    "Front spring rate at the wheel",
+    9.5,
+    "N/mm"
+   ],
+   [
+    "Rear spring rate at the wheel",
+    9.7,
+    "N/mm"
+   ],
+   [
+    "Front ride frequency",
+    1.22,
+    "Hz"
+   ],
+   [
+    "Rear ride frequency",
+    1.01,
+    "Hz"
+   ],
+   [
+    "Tyre stiffness, front",
+    116,
+    "N/mm"
+   ],
+   [
+    "Tyre stiffness, rear",
+    151,
+    "N/mm"
+   ],
+   [
+    "Steering ratio, handwheel to road wheels",
+    16,
+    ":1"
+   ],
+   [
+    "Yaw inertia, whole car",
+    1197,
+    "kg m²"
+   ]
+  ],
+  "dynamics": [
+   [
+    "0-30 mph",
+    4.8,
+    "s"
+   ],
+   [
+    "0-60 mph",
+    18.3,
+    "s"
+   ],
+   [
+    "0-100 mph",
+    null,
+    "s"
+   ],
+   [
+    "Standing quarter mile",
+    21.1,
+    "s"
+   ],
+   [
+    "Speed at the quarter mile",
+    61.9,
+    "mph"
+   ],
+   [
+    "Standing kilometre",
+    40.3,
+    "s"
+   ],
+   [
+    "Top speed",
+    79.7,
+    "mph"
+   ],
+   [
+    "Engine speed at top speed",
+    4082,
+    "rpm"
+   ],
+   [
+    "60-0 mph, best stop",
+    44.6,
+    "m"
+   ],
+   [
+    "Average deceleration in that stop",
+    0.82,
+    "g"
+   ],
+   [
+    "Pedal force for it",
+    504,
+    "N"
+   ],
+   [
+    "Cornering limit, 100 ft radius",
+    0.66,
+    "g"
+   ],
+   [
+    "Understeer, 0.1 to 0.35 g",
+    2.2,
+    "deg/g at the road wheels"
+   ],
+   [
+    "Body roll",
+    8.3,
+    "deg/g"
+   ],
+   [
+    "Turning circle, kerb to kerb",
+    10.8,
+    "m"
+   ],
+   [
+    "Steering effort when parked",
+    8,
+    "N m at the rim"
+   ],
+   [
+    "Change in turn after lifting off at 0.4 g",
+    53,
+    "%"
+   ],
+   [
+    "Change in turn after lifting off at 0.6 g",
+    null,
+    "%"
+   ],
+   [
+    "100 mm speed hump at 20 mph, peak at the seat",
+    0.43,
+    "g"
+   ]
+  ]
+ },
+ "huayra": {
+  "statics": [
+   [
+    "Mass with driver and half a tank",
+    1494,
+    "kg"
+   ],
+   [
+    "Weight on the front wheels",
+    44.2,
+    "%"
+   ],
+   [
+    "Centre of gravity height",
+    0.44,
+    "m"
+   ],
+   [
+    "Peak power delivered",
+    730,
+    "PS"
+   ],
+   [
+    "at engine speed",
+    5840,
+    "rpm"
+   ],
+   [
+    "Peak torque delivered",
+    1003,
+    "N m"
+   ],
+   [
+    "at engine speed ",
+    2500,
+    "rpm"
+   ],
+   [
+    "Power to weight",
+    489,
+    "PS/tonne"
+   ],
+   [
+    "Overall ratio, first gear",
+    8.93,
+    ":1"
+   ],
+   [
+    "Overall ratio, top gear",
+    1.76,
+    ":1"
+   ],
+   [
+    "Road speed per 1000 rpm in top",
+    45.9,
+    "mph"
+   ],
+   [
+    "Drag area, Cd x A",
+    0.632,
+    "m²"
+   ],
+   [
+    "Drag at 100 mph",
+    758,
+    "N"
+   ],
+   [
+    "Lift at 100 mph",
+    -196,
+    "N"
+   ],
+   [
+    "Front spring rate at the wheel",
+    48,
+    "N/mm"
+   ],
+   [
+    "Rear spring rate at the wheel",
+    74,
+    "N/mm"
+   ],
+   [
+    "Front ride frequency",
+    1.89,
+    "Hz"
+   ],
+   [
+    "Rear ride frequency",
+    2.04,
+    "Hz"
+   ],
+   [
+    "Tyre stiffness, front",
+    267,
+    "N/mm"
+   ],
+   [
+    "Tyre stiffness, rear",
+    323,
+    "N/mm"
+   ],
+   [
+    "Steering ratio, handwheel to road wheels",
+    13.1,
+    ":1"
+   ],
+   [
+    "Yaw inertia, whole car",
+    2236,
+    "kg m²"
+   ]
+  ],
+  "dynamics": [
+   [
+    "0-30 mph",
+    1.7,
+    "s"
+   ],
+   [
+    "0-60 mph",
+    3.4,
+    "s"
+   ],
+   [
+    "0-100 mph",
+    6.1,
+    "s"
+   ],
+   [
+    "Standing quarter mile",
+    10.8,
+    "s"
+   ],
+   [
+    "Speed at the quarter mile",
+    141.7,
+    "mph"
+   ],
+   [
+    "Standing kilometre",
+    18.9,
+    "s"
+   ],
+   [
+    "Top speed",
+    224,
+    "mph"
+   ],
+   [
+    "Engine speed at top speed",
+    6359,
+    "rpm"
+   ],
+   [
+    "60-0 mph, best stop",
+    34.3,
+    "m"
+   ],
+   [
+    "Average deceleration in that stop",
+    1.07,
+    "g"
+   ],
+   [
+    "Pedal force for it",
+    600,
+    "N"
+   ],
+   [
+    "Cornering limit, 100 ft radius",
+    1.03,
+    "g"
+   ],
+   [
+    "Understeer, 0.1 to 0.35 g",
+    1.2,
+    "deg/g at the road wheels"
+   ],
+   [
+    "Body roll",
+    1.7,
+    "deg/g"
+   ],
+   [
+    "Turning circle, kerb to kerb",
+    12.6,
+    "m"
+   ],
+   [
+    "Steering effort when parked",
+    6,
+    "N m at the rim"
+   ],
+   [
+    "Change in turn after lifting off at 0.4 g",
+    7,
+    "%"
+   ],
+   [
+    "Change in turn after lifting off at 0.6 g",
+    9,
+    "%"
+   ],
+   [
+    "100 mm speed hump at 20 mph, peak at the seat",
+    0.61,
+    "g"
+   ]
+  ]
+ }
+}

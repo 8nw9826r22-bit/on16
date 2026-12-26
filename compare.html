@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Beetle and Huayra compared</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--bg:#f4f1ea;--ink:#1d2326;--dim:#5d676b;--line:#d3cec2;--card:#fffdf8;--m:#2f6b4a;--d:#2c5f8a;--e:#a35a12;--red:#a8281e;--yel:#8a6d00}
+@media (prefers-color-scheme:dark){:root{--bg:#1d2326;--ink:#f3efe4;--dim:#a5afb2;--line:#3a4448;--card:#252d30;--m:#7fcf9f;--d:#8fc0e8;--e:#e8ad6a;--red:#f08a7e;--yel:#ecd04e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif}main{max-width:1120px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px}h2{font-size:20px;margin:36px 0 6px}h3{font-size:15px;margin:22px 0 4px}p{max-width:68ch;margin:0 0 10px}a{color:inherit}
+.key span{margin-right:16px;font-weight:600}.measured{color:var(--m)}.derived{color:var(--d)}.estimated{color:var(--e)}
+.tools{position:sticky;top:0;background:var(--bg);padding:10px 0;display:flex;gap:10px;flex-wrap:wrap;z-index:2;border-bottom:1px solid var(--line)}input,select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}input{flex:1;min-width:180px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);font-variant-numeric:tabular-nums}th,td{text-align:left;vertical-align:top;padding:7px 10px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--dim);font-weight:600}.n{text-align:right;white-space:nowrap}
+td.v{min-width:120px;max-width:250px;overflow-wrap:anywhere}td small{display:block;font-size:12px;font-weight:600}details{font-size:13px;color:var(--dim)}summary{cursor:pointer}details p{margin:4px 0 0;max-width:46ch}.b{color:var(--red)}.y{color:var(--yel)}
+</style></head><body><main>
+<h1>1968 Beetle 1500 and 2014 Huayra</h1>
+<p>Every value either car uses, side by side. The simulator reads these same files, so this page cannot drift from what you drive.</p>
+<p class="key"><span class="measured">Measured</span><span class="derived">Derived</span><span class="estimated">Estimated</span></p>
+<p>Measured comes from a named source. Derived is worked out from sourced figures. Estimated means no source was found; the note explains the reasoning.</p>
+<div id="calc"></div><h2>All input values</h2><p id="count"></p>
+<div class="tools"><input id="q" type="search" placeholder="Search, for example spring or tyre" aria-label="Search values"><select id="s" aria-label="Show"><option value="">All values</option><option value="estimated">Estimated in either car</option><option value="measured">Measured in both cars</option></select></div>
+<div id="all"></div></main>
+<script type="module">
+const $ = i => document.getElementById(i), get = f => fetch('./' + f).then(r => r.json()), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
+const names = { env: 'Air and gravity', mass: 'Mass and balance', geom: 'Dimensions', tyre: 'Tyres', tyreRear: 'Rear tyres where they differ', front: 'Front suspension', rear: 'Rear suspension', steer: 'Steering', brake: 'Brakes', aero: 'Aerodynamics', engine: 'Engine', drive: 'Clutch, gearbox and differential', driver: 'Automatic-mode driver, or gearbox computer', elec: 'Electronics: ABS, traction, stability, flaps, launch', pilot: 'Autodrive robot', body: 'Bodywork contact', lights: 'Lights', track: 'Test lanes (shared)' };
+const word = k => k.replace(/([A-Z]|\d+)/g, ' $1').toLowerCase().replace(/^./, c => c.toUpperCase());
+const num = v => typeof v === 'number' ? (Math.abs(v) >= 1e5 || (v && Math.abs(v) < 1e-3) ? v.toExponential(3).replace(/e([+-])(\d+)/, (m, s, d) => ' × 10' + (s === '-' ? '⁻' : '') + [...d].map(c => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('')) : String(+v.toPrecision(6))) : Array.isArray(v) ? v.map(num).join(typeof v[0] === 'object' ? '; ' : ', ') : v && typeof v === 'object' ? Object.entries(v).map(([k, x]) => k + ' ' + x).join(', ') : String(v);
+const table = head => { const w = el('div', 'wrap'), t = el('table'), r = t.createTHead().insertRow(); head.forEach(([h, c]) => r.append(el('th', c, h))); w.append(t); return [w, t.createTBody()]; };
+try {
+  const [B, M, R] = await Promise.all([get('car-data.json'), get('huayra-data.json'), get('results.json')]);
+  for (const [k, title, text] of [['dynamics', 'How they drive', 'Measured in the simulator, driver only, with the same procedure for both cars.'], ['statics', 'Calculated from the inputs', 'Worked out by the physics core before the car moves.']]) {
+    $('calc').append(el('h2', '', title), el('p', '', text)); const [w, b] = table([['Figure'], ['Beetle', 'n b'], ['Huayra', 'n y'], ['Unit']]);
+    R.beetle[k].forEach((q, i) => { const r = b.insertRow(), show = v => v === null ? 'not reached' : v.toLocaleString('en-GB'); r.append(el('td', '', q[0].trim()), el('td', 'n', show(q[1])), el('td', 'n', show(R.huayra[k][i][1])), el('td', '', q[2])); }); $('calc').append(w); }
+  const cell = (x, S) => { const d = el('td', 'v'); if (!x) { d.textContent = 'Not used'; d.style.color = 'var(--dim)'; return d; } d.append(el('span', '', num(x.value)), el('small', x.status, x.status[0].toUpperCase() + x.status.slice(1) + (x.uncertainty && x.uncertainty !== '-' ? ', ' + x.uncertainty : '')));
+    const o = el('details'); o.append(el('summary', '', 'Source')); if (x.note) o.append(el('p', '', x.note)); o.append(el('p', '', S[x.source] || x.source)); d.append(o); return d; };
+  const rows = [], n = { b: {}, m: {} };
+  for (const g of new Set([...Object.keys(names), ...Object.keys(B.parameters), ...Object.keys(M.parameters)])) { const b = B.parameters[g] || {}, m = M.parameters[g] || {}, ks = new Set([...Object.keys(b), ...Object.keys(m)]); if (!ks.size) continue;
+    const box = el('section'); box.append(el('h3', '', names[g] || word(g))); const [w, t] = table([['Value'], ['Beetle', 'b'], ['Huayra', 'y'], ['Unit']]); box.append(w); $('all').append(box); const mine = [];
+    for (const k of ks) { const r = t.insertRow(); for (const [x, c] of [[b[k], n.b], [m[k], n.m]]) if (x) c[x.status] = (c[x.status] || 0) + 1; r.append(el('td', '', word(k)), cell(b[k], B.sources), cell(m[k], M.sources), el('td', '', (m[k] || b[k]).unit)); mine.push({ r, st: [b[k]?.status, m[k]?.status], text: (names[g] + ' ' + word(k) + ' ' + r.textContent).toLowerCase() }); } rows.push({ box, mine }); }
+  $('count').textContent = `Beetle: ${n.b.measured} measured, ${n.b.derived} derived, ${n.b.estimated} estimated. Huayra: ${n.m.measured} measured, ${n.m.derived} derived, ${n.m.estimated} estimated. Shared air, road and lane values are counted for both.`;
+  const f = () => { const q = $('q').value.trim().toLowerCase(), s = $('s').value; for (const { box, mine } of rows) { let any = 0; for (const x of mine) { const ok = (!q || x.text.includes(q)) && (!s || (s === 'measured' ? x.st.every(v => v === 'measured') : x.st.includes(s))); x.r.hidden = !ok; any += ok; } box.hidden = !any; } }; $('q').addEventListener('input', f); $('s').addEventListener('change', f);
+} catch (e) { $('calc').append(el('p', '', 'The data could not be loaded. Open this page from GitHub Pages or a local web server, not by double-clicking the file.')); console.error(e); }
+</script></body></html>

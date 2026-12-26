@@ -1,0 +1,2442 @@
+{
+ "title": "1968 Volkswagen Type 1 1500 sedan, US market, 4-speed manual, swing axle",
+ "statusKey": {
+  "measured": "Published or measured figure taken from the named source",
+  "derived": "Calculated from a sourced figure",
+  "estimated": "No source found or readable; estimate or unchecked recollection, method in the note"
+ },
+ "sources": {
+  "RT67": "Road & Track, February 1967, 'VW 1500' road test pp.36-37 (1967 US 1500 swing-axle sedan). Page scans: curbsideclassic.com/wp-content/uploads/2021/09/vw-1.jpeg and vw-2.jpeg. Read directly from the scan.",
+  "NHTSA_IN": "NHTSA Light Vehicle Inertial Parameter Database (SAE 1999-01-1336), 1971 VW Beetle V199. eng.auburn.edu/~dmbevly/mech4420/vehicle_params.pdf and scribd.com/document/348199433",
+  "NHTSA_COR": "NHTSA DOT HS-820 198 / PB 211-015 (1972), rosap.ntl.bts.gov/view/dot/92396. The VW tested was a 1962 car, i.e. older rear suspension and engine than this one.",
+  "FORD60": "Ford wind-tunnel data (J.F. White, SAE, March 1960; Car Life Sept 1961) for a 1960 VW, reproduced at curbsideclassic.com/analysis/how-aerodynamic-were-the-cars-of-1960/ and comment-image/2115980.jpg",
+  "CC_CD": "curbsideclassic.com aerodynamics article and Wikipedia 'Volkswagen Beetle': Cd 0.48 commonly quoted, 0.48-0.50 for 1968-on",
+  "DEWIKI": "de.wikipedia.org/wiki/VW_Käfer data table, 1500 (1966-70): 32 kW (44 PS) at 4000/min, 100 Nm (10.2 mkp) at 2000/min, DIN. Cross-check: fastestlaps.com VW Käfer 1500 (same power, torque and speeds)",
+  "OM68": "1968 Beetle owner's manual, OCR text fragment shown by search for scribd.com/document/804769245 (full manual not readable)",
+  "SAMBA_G": "thesamba.com forum t=227453, gear ratio table: 1968-70 Type 1 reverse 3.61, gears 3.80/2.06/1.26/0.89, 4.125 final (text seen via search result)",
+  "CB": "CB Performance torsion bar chart, cbperformance.com/articles.php?ID=251 (22 mm x 21 3/4 in = 588; units not printed on the chart, checked as in-lbf/deg)",
+  "AZ": "Chilton/AutoZone repair guide text via search: 1967 Type 1 rear torsion bars 21 mm diameter, 21.7 in long. Cross-check: shoptalkforums.com t=149545",
+  "STF": "shoptalkforums.com t=122224 (user 'Marc'): US 1967-on dual-circuit master cylinder 19.05 mm; rear wheel cylinders 17.46 mm from 1968",
+  "PG": "partsgeek.com and oreillyauto.com 1968 Beetle listings: front wheel cylinder 7/8 in, rear 11/16 in; drum 230 mm. Cross-check: vw.zenseeker.net/Brakes.htm (22 mm / 17 mm)",
+  "WONG": "J.Y. Wong, Theory of Ground Vehicles, ch.1 (excerpts seen via search): bias-ply camber stiffness about one-fifth of cornering stiffness; peak cornering force near 18 deg slip for passenger tyres",
+  "GENTA": "'Wheels and Tires' chapter, academia.edu/98391093 (excerpt seen via search): bias-ply cornering stiffness coefficient about 0.12 per degree",
+  "JB": "1968-69 VW 1500 sedan wiring diagram, jbugs.com/VW-Tech-Article-1968-69-Wiring.html (read from the drawing)",
+  "J1383": "SAE J1383 (1985), law.resource.org/pub/us/cfr/ibr/005/sae.j1383.1985.html, Tables 1-3: photometric figures for 7 in two-lamp sealed beams of the SAE J579c type. The 1968 car used the earlier J579a; no 1968 beam measurement was found.",
+  "UMTRI99": "UMTRI-99-31 (deepblue.lib.umich.edu): FMVSS 108 of 1968 used SAE J585c, tail lamp 15 cd maximum; stop and red turn signals 80 to 300 cd class",
+  "B1034": "bulbtypes.com/volkswagen/beetle/tail-light: 1967-70 Beetle bulb 1034, 12 V 21/5 W. NHTSA interpretation 77-1.38: 1157-type tail filament 3 cp",
+  "CFR108": "Federal Register 2007-12-04 (FMVSS 108): turn signal flash rate 60 to 120 per minute",
+  "RL": "NCDOT 2008-05, TTI 0-4150-4 and NCHRP Synthesis 306: retroreflectivity of white road paint 170-300 mcd/m2/lx at 30 m geometry",
+  "SCHM": "Tandem elliptical cam tyre model of A. Schmeitz (TU Delft, 2004), with starting values ae = be = r0, ce = 1.8, spacing 0.8 x patch length as listed in S. Siramdasu / Y. Siramdasu, Virginia Tech theses (vtechworks.lib.vt.edu)",
+  "ISO": "ISO 8608 road classes: geometric means 16, 64, 256, 1024 x 10^-6 m^3 for A-D at 0.1 cycle/m, slope -2 (doi mdpi 2076-3417/16/23/11622; etrr.springeropen.com 10.1007/s12544-013-0127-8); band 0.011-2.83 cycle/m",
+  "WATTS": "Watts hump, 3.7 m x 100 mm circular arc (TRRL LR 597, 1973, trl.co.uk)",
+  "TRL417": "TRL Report 417 (trl.co.uk): 75 mm humps, 3.7 m sinusoidal and round-top, 8 m flat-top with 1 m ramps",
+  "TRANSP": "Transpolis La Valbonne proving ground, transpolis.fr/la-valbonne: published dimensions of potholes, washboard, manhole covers and twist blocks",
+  "AUREL": "AUREL proving ground, polygonaurel.cz: Belgian pave section 70 x 4 m",
+  "USER": "Specified in the project brief",
+  "REC": "Not sourced: figure recalled by the author (an AI) from general knowledge and not checked against a document",
+  "EST": "Not sourced: engineering estimate, method in the note",
+  "CALC": "Calculated from other entries in this file"
+ },
+ "parameters": {
+  "env": {
+   "g": {
+    "value": 9.80665,
+    "unit": "m/s^2",
+    "source": "USER",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Standard gravity"
+   },
+   "rho": {
+    "value": 1.2,
+    "unit": "kg/m^3",
+    "source": "USER",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "Sea level, 21 °C, no wind"
+   },
+   "p0": {
+    "value": 101325,
+    "unit": "Pa",
+    "source": "USER",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "Sea-level standard pressure"
+   },
+   "T0": {
+    "value": 294.15,
+    "unit": "K",
+    "source": "USER",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "21 °C"
+   }
+  },
+  "mass": {
+   "kerb": {
+    "value": 811.9,
+    "unit": "kg",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±2%",
+    "note": "1790 lb kerb weight. German listings give 820 kg (auto-wiki.org, motorimdetail.de). Assumed to include a full tank."
+   },
+   "fuelTank": {
+    "value": 40.1,
+    "unit": "L",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±2%",
+    "note": "10.6 US gal"
+   },
+   "fuelFill": {
+    "value": 0.5,
+    "unit": "-",
+    "source": "USER",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Half tank"
+   },
+   "fuelDensity": {
+    "value": 0.74,
+    "unit": "kg/L",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±3%",
+    "note": "Typical petrol"
+   },
+   "fuelPos": {
+    "value": [
+     0.05,
+     0,
+     0.55
+    ],
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±0.1 m",
+    "note": "Tank sits above the front axle. x forward of front axle, y left, z above ground"
+   },
+   "driver": {
+    "value": 75,
+    "unit": "kg",
+    "source": "USER",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "driverPos": {
+    "value": [
+     -1.3,
+     0.27,
+     0.62
+    ],
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±0.08 m",
+    "note": "Left-hand drive; steering wheel is 0.26 m from the centreline in the car model"
+   },
+   "rearFractionKerb": {
+    "value": 0.5864,
+    "unit": "-",
+    "source": "NHTSA_IN",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "CG 1.412 m behind front axle on a 2.408 m wheelbase. Agrees with R&T's 42/58 with driver aboard."
+   },
+   "cgHeight": {
+    "value": 0.499,
+    "unit": "m",
+    "source": "NHTSA_IN",
+    "status": "measured",
+    "uncertainty": "±0.02 m",
+    "note": "1971 car (IRS, 1600). The PDF text does not label the row; matched to the Beetle because (track/2)/height = 1.3205/(2*0.499) = 1.323, the static stability factor printed in that row (1.324)."
+   },
+   "inertiaRoll": {
+    "value": 235,
+    "unit": "kg m^2",
+    "source": "NHTSA_IN",
+    "status": "measured",
+    "uncertainty": "±6%",
+    "note": "1971 car, 857 kg. Scaled by mass ratio to this car."
+   },
+   "inertiaPitch": {
+    "value": 1196,
+    "unit": "kg m^2",
+    "source": "NHTSA_IN",
+    "status": "measured",
+    "uncertainty": "±6%",
+    "note": "as above"
+   },
+   "inertiaYaw": {
+    "value": 1289,
+    "unit": "kg m^2",
+    "source": "NHTSA_IN",
+    "status": "measured",
+    "uncertainty": "±6%",
+    "note": "as above"
+   },
+   "inertiaRefMass": {
+    "value": 856.9,
+    "unit": "kg",
+    "source": "NHTSA_IN",
+    "status": "measured",
+    "uncertainty": "±0.5%",
+    "note": "8403 N"
+   },
+   "unsprungFront": {
+    "value": 29,
+    "unit": "kg per wheel",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Tyre 8 + rim 7 + drum and hub 7 + knuckle/ball joints 4 + share of arms 3"
+   },
+   "unsprungRear": {
+    "value": 33,
+    "unit": "kg per wheel",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Tyre 8 + rim 7 + drum 7 + bearing housing and tube 6 + share of shaft and spring plate 5"
+   },
+   "wheelDiametral": {
+    "value": 0.4,
+    "unit": "kg m^2",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "About half the spin inertia plus hub parts"
+   }
+  },
+  "geom": {
+   "wheelbase": {
+    "value": 2.4,
+    "unit": "m",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±0.3%",
+    "note": "94.5 in"
+   },
+   "trackFront": {
+    "value": 1.306,
+    "unit": "m",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "51.4 in"
+   },
+   "trackRear": {
+    "value": 1.356,
+    "unit": "m",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "53.4 in; swing-axle track varies with ride height"
+   },
+   "length": {
+    "value": 4.079,
+    "unit": "m",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±1.5%",
+    "note": "160.6 in is the 1967 car. The 1968 US car has different bumpers; German listings give 4030 mm."
+   },
+   "width": {
+    "value": 1.539,
+    "unit": "m",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±0.5%",
+    "note": "60.6 in"
+   },
+   "height": {
+    "value": 1.501,
+    "unit": "m",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±0.5%",
+    "note": "59.1 in unladen"
+   }
+  },
+  "tyre": {
+   "size": {
+    "value": "5.60-15 crossply, 4J rim",
+    "unit": "-",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "n/a",
+    "note": "Standard fitment for the car. Information only; the physics uses the values below"
+   },
+   "pressureFront": {
+    "value": 110316,
+    "unit": "Pa",
+    "source": "OM68",
+    "status": "measured",
+    "uncertainty": "±7%",
+    "note": "16 psi with 1-2 occupants. OCR shows '18' but the same table gives 17 psi when fully loaded, so the light-load figure is read as 16."
+   },
+   "pressureRear": {
+    "value": 165474,
+    "unit": "Pa",
+    "source": "OM68",
+    "status": "measured",
+    "uncertainty": "±3%",
+    "note": "24 psi (1.7 kgf/cm2) with 1-2 occupants"
+   },
+   "r0": {
+    "value": 0.322,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±1%",
+    "note": "Free radius. 15 in rim plus about 5.35 in section height each side; matches the car model's tyre"
+   },
+   "rollingRadius": {
+    "value": 0.3092,
+    "unit": "m",
+    "source": "RT67",
+    "status": "derived",
+    "uncertainty": "±1%",
+    "note": "3040 engine rev/mile in top divided by 3.67 = 828 wheel rev/mile"
+   },
+   "crownRadius": {
+    "value": 0.075,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Rounded crossply tread section"
+   },
+   "kzBase": {
+    "value": 45000,
+    "unit": "N/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Vertical stiffness = base + slope x pressure; gives about 17 mm deflection at the rear static load"
+   },
+   "kzSlope": {
+    "value": 0.64,
+    "unit": "N/m per Pa",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%"
+   },
+   "cz": {
+    "value": 180,
+    "unit": "N s/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Carcass hysteresis, about 4% of critical for the wheel-hop mode"
+   },
+   "kLat": {
+    "value": 95000,
+    "unit": "N/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Lateral carcass stiffness, sets how far the contact patch moves sideways under load"
+   },
+   "Fz0": {
+    "value": 2950,
+    "unit": "N",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Reference load: about 80% of rated load"
+   },
+   "p0": {
+    "value": 165474,
+    "unit": "Pa",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "-",
+    "note": "Reference pressure 24 psi"
+   },
+   "corneringCoeff": {
+    "value": 6.88,
+    "unit": "1/rad",
+    "source": "GENTA",
+    "status": "measured",
+    "uncertainty": "±15%",
+    "note": "0.12 per degree at reference load and pressure"
+   },
+   "loadPeak": {
+    "value": 1.5,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Load (x Fz0) at which cornering stiffness stops rising, at reference pressure. Scales with pressure."
+   },
+   "camberFraction": {
+    "value": 0.2,
+    "unit": "-",
+    "source": "WONG",
+    "status": "measured",
+    "uncertainty": "±20%",
+    "note": "Camber stiffness / cornering stiffness for bias-ply"
+   },
+   "longCoeff": {
+    "value": 12.0,
+    "unit": "1/unit slip",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Longitudinal slip stiffness / load. Peak near 17% slip"
+   },
+   "muX": {
+    "value": 0.92,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±8%",
+    "note": "Peak braking friction at reference load on dry asphalt. Range chosen so that R&T's 0.81 g stop is physically possible"
+   },
+   "muY": {
+    "value": 0.8,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Peak cornering friction. No measured curve for a 5.60-15 was found; 1960s crossply passenger tyres are usually put at 0.7-0.9"
+   },
+   "muLoad": {
+    "value": 0.11,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±35%",
+    "note": "Friction lost per Fz0 of extra load"
+   },
+   "muSpeed": {
+    "value": 0.005,
+    "unit": "s/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±60%",
+    "note": "Friction falls slightly with sliding speed"
+   },
+   "shapeC": {
+    "value": 1.3,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Magic Formula shape factor: sliding friction is 89% of peak"
+   },
+   "shapeE": {
+    "value": 0.0,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±0.5",
+    "note": "Curvature; puts peak lateral force near 16-18 deg slip (Wong)"
+   },
+   "relaxLat": {
+    "value": 0.38,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Lateral relaxation length, slightly over one rolling radius"
+   },
+   "relaxLong": {
+    "value": 0.2,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%"
+   },
+   "treadWidth": {
+    "value": 0.105,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%"
+   },
+   "trailFraction": {
+    "value": 0.33,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Pneumatic trail / half patch length at zero slip (brush model)"
+   },
+   "crr0": {
+    "value": 0.0169,
+    "unit": "-",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Recalled from Wong's bias-ply formula f = 0.0169 + 0.19e-6 V^2 (V in km/h). Check against the book."
+   },
+   "crr2": {
+    "value": 2.46e-06,
+    "unit": "s^2/m^2",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "as above, converted to m/s"
+   },
+   "spinInertiaFront": {
+    "value": 0.68,
+    "unit": "kg m^2",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Tyre 8 kg at 0.27 m + rim 7 kg at 0.15 m + drum"
+   },
+   "spinInertiaRear": {
+    "value": 0.72,
+    "unit": "kg m^2",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "as front plus half shaft"
+   },
+   "tempBest": {
+    "value": 60,
+    "unit": "deg C",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20 K",
+    "note": "Tyre temperature. Grip falls 10% one tempWidth from tempBest; cornering stiffness falls by tempSoften per degree. No data for a 1960s crossply was found; the size of the effect is taken as smaller than for modern tyres"
+   },
+   "tempWidth": {
+    "value": 70,
+    "unit": "K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Tyre temperature. Grip falls 10% one tempWidth from tempBest; cornering stiffness falls by tempSoften per degree. No data for a 1960s crossply was found; the size of the effect is taken as smaller than for modern tyres"
+   },
+   "tempSoften": {
+    "value": 0.0025,
+    "unit": "1/K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Tyre temperature. Grip falls 10% one tempWidth from tempBest; cornering stiffness falls by tempSoften per degree. No data for a 1960s crossply was found; the size of the effect is taken as smaller than for modern tyres"
+   },
+   "heatSurface": {
+    "value": 2200,
+    "unit": "J/K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Tyre temperature. Grip falls 10% one tempWidth from tempBest; cornering stiffness falls by tempSoften per degree. No data for a 1960s crossply was found; the size of the effect is taken as smaller than for modern tyres"
+   },
+   "heatCore": {
+    "value": 7500,
+    "unit": "J/K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Tyre temperature. Grip falls 10% one tempWidth from tempBest; cornering stiffness falls by tempSoften per degree. No data for a 1960s crossply was found; the size of the effect is taken as smaller than for modern tyres"
+   },
+   "heatLink": {
+    "value": 24,
+    "unit": "W/K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Tyre temperature. Grip falls 10% one tempWidth from tempBest; cornering stiffness falls by tempSoften per degree. No data for a 1960s crossply was found; the size of the effect is taken as smaller than for modern tyres"
+   },
+   "heatAir": {
+    "value": [
+     4,
+     0.75
+    ],
+    "unit": "W/K; W s/(K m)",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Tyre temperature. Grip falls 10% one tempWidth from tempBest; cornering stiffness falls by tempSoften per degree. No data for a 1960s crossply was found; the size of the effect is taken as smaller than for modern tyres"
+   },
+   "crrPressureExp": {
+    "value": 0.3,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Rolling resistance rises as (reference pressure / actual pressure)^this"
+   },
+   "scrubFactor": {
+    "value": 0.45,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Parking: greatest twisting torque of the patch / (friction x load x half patch length)"
+   },
+   "scrubAngle": {
+    "value": 0.1,
+    "unit": "rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Parking: twist at which the patch starts to slide"
+   },
+   "carcassDamping": {
+    "value": 0.12,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Damping ratio of the carcass in-plane springs, felt only below 2 m/s"
+   },
+   "camLength": {
+    "value": 1.0,
+    "unit": "x free radius",
+    "source": "SCHM",
+    "status": "measured",
+    "uncertainty": "±5%",
+    "note": "Half-length of the elliptical cams that filter the road through the tyre"
+   },
+   "camHeight": {
+    "value": 1.0,
+    "unit": "x free radius",
+    "source": "SCHM",
+    "status": "measured",
+    "uncertainty": "±5%"
+   },
+   "camPower": {
+    "value": 1.8,
+    "unit": "-",
+    "source": "SCHM",
+    "status": "measured",
+    "uncertainty": "±10%",
+    "note": "Published starting values for modern tyres; no 5.60-15 crossply data found"
+   },
+   "camSpacing": {
+    "value": 0.8,
+    "unit": "x patch length",
+    "source": "SCHM",
+    "status": "measured",
+    "uncertainty": "±10%"
+   },
+   "rimGap": {
+    "value": 0.085,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Deflection at which the tyre is squashed against the rim"
+   },
+   "rimStiffness": {
+    "value": 1200000.0,
+    "unit": "N/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Stiffness once the rim is reached"
+   }
+  },
+  "front": {
+   "armLength": {
+    "value": 0.15,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Trailing arm length of the ball-joint beam"
+   },
+   "wheelRate": {
+    "value": 9500,
+    "unit": "N/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Two leaf torsion bundles. No rate found; set for a 1.25 Hz ride frequency"
+   },
+   "arb": {
+    "value": 3600,
+    "unit": "N/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±35%",
+    "note": "Force per metre of left-right wheel height difference: 12 mm bar, about 0.95 m long, 0.21 m arms"
+   },
+   "bumpTravel": {
+    "value": 0.075,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%"
+   },
+   "droopTravel": {
+    "value": 0.07,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%"
+   },
+   "damperBump": {
+    "value": 420,
+    "unit": "N s/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "At the wheel. About 0.25 of critical on average. No damper curve found"
+   },
+   "damperRebound": {
+    "value": 880,
+    "unit": "N s/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "as above, 2:1 rebound to bump as usual for the period"
+   },
+   "camber": {
+    "value": 0.5,
+    "unit": "deg",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±0.3 deg",
+    "note": "Workshop setting recalled as 30' ± 20'"
+   },
+   "caster": {
+    "value": 3.33,
+    "unit": "deg",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±1 deg",
+    "note": "Recalled as 3°20' ± 1°"
+   },
+   "kpi": {
+    "value": 5.0,
+    "unit": "deg",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±1 deg",
+    "note": "Steering axis inclination"
+   },
+   "scrub": {
+    "value": 0.05,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Steering axis to wheel centre plane at ground level"
+   },
+   "toeTotal": {
+    "value": 0.5,
+    "unit": "deg",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±0.25 deg",
+    "note": "Total toe-in"
+   }
+  },
+  "pilot": {
+   "yaw": {
+    "value": 0.4,
+    "unit": "rad per rad/s",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: how strongly it corrects a turn rate that is too high or low"
+   },
+   "preview": {
+    "value": 0.88,
+    "unit": "s",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: how far ahead it aims"
+   },
+   "understeer": {
+    "value": 0.0037,
+    "unit": "rad s^2/m",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: extra steering it expects per unit of cornering"
+   },
+   "bend": {
+    "value": 0,
+    "unit": "-",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: rise of that near the limit: none, this car swings its tail out instead"
+   },
+   "grip": {
+    "value": 0.56,
+    "unit": "-",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: share of peak grip used in corners"
+   },
+   "brake": {
+    "value": 0.48,
+    "unit": "-",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: and in braking"
+   },
+   "use": {
+    "value": 0.8,
+    "unit": "-",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: share of engine power it counts on"
+   },
+   "fullBrake": {
+    "value": 8.5,
+    "unit": "m/s^2",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: deceleration it expects from a full press of the pedal"
+   },
+   "margin": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "n/a",
+    "note": "Autodrive robot: space it leaves beside obstacles"
+   }
+  },
+  "rear": {
+   "pivotY": {
+    "value": 0.11,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Axle tube ball centre from the car centreline, scaled from gearbox width"
+   },
+   "plateOnTube": {
+    "value": 0.42,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Distance along the tube from ball to spring plate"
+   },
+   "plateLength": {
+    "value": 0.42,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±8%",
+    "note": "Spring plate, torsion bar axis to axle tube"
+   },
+   "torsionDia": {
+    "value": 21,
+    "unit": "mm",
+    "source": "AZ",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "1967-68 swing-axle bars"
+   },
+   "torsionRate22": {
+    "value": 588,
+    "unit": "in lbf/deg",
+    "source": "CB",
+    "status": "measured",
+    "uncertainty": "±5%",
+    "note": "22 mm bar of the same 21 3/4 in length. Unit check: steel bar with 479 mm free length gives this value in in-lbf/deg"
+   },
+   "torsionRateDia": {
+    "value": 22,
+    "unit": "mm",
+    "source": "CB",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Bar the rate above belongs to; scaled by diameter^4"
+   },
+   "equalizerRate": {
+    "value": 2000,
+    "unit": "N/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Per wheel, both wheels moving up together. R&T says the bar restores part of the rate lost by fitting softer bars: 588 down to 488 is about 2 N/mm at the wheel"
+   },
+   "equalizerClearance": {
+    "value": 0.025,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "R&T confirms there is clearance before the bar works, without giving a figure"
+   },
+   "bumpTravel": {
+    "value": 0.085,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%"
+   },
+   "droopTravel": {
+    "value": 0.095,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Limits how far the wheel can tuck under"
+   },
+   "damperBump": {
+    "value": 560,
+    "unit": "N s/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "At the wheel, method as front"
+   },
+   "damperRebound": {
+    "value": 1150,
+    "unit": "N s/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%"
+   },
+   "camber": {
+    "value": 0.5,
+    "unit": "deg",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±1 deg",
+    "note": "With driver and half tank. Workshop range recalled as about +1° ± 1°"
+   },
+   "bumpStopRate": {
+    "value": 90000,
+    "unit": "N/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Rubber stops, both axles; force rises with the square of compression"
+   },
+   "damperDigression": {
+    "value": 0.6,
+    "unit": "s/m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Both axles: damping rate falls as 1/(1 + this x speed), blow-off valving"
+   },
+   "bumpStopLength": {
+    "value": [
+     0.025,
+     0.015
+    ],
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Rubber engaged over the last part of bump and droop travel, both axles"
+   }
+  },
+  "steer": {
+   "turns": {
+    "value": 2.75,
+    "unit": "turns",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "±3%",
+    "note": "Lock to lock"
+   },
+   "lockInner": {
+    "value": 34,
+    "unit": "deg",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±2 deg",
+    "note": "Inner wheel at full lock"
+   },
+   "lockOuter": {
+    "value": 28,
+    "unit": "deg",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±1 deg",
+    "note": "Outer wheel at full lock"
+   },
+   "wheelInertia": {
+    "value": 0.04,
+    "unit": "kg m^2",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Handwheel and column"
+   },
+   "friction": {
+    "value": 0.7,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Dry friction in the box, at the handwheel"
+   },
+   "damping": {
+    "value": 0.2,
+    "unit": "N m s/rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Box plus the hydraulic steering damper, at the handwheel. Equals about 50 N m s/rad at the road wheels: damper about 2500 N s/m on a 0.13 m arm, plus the box"
+   },
+   "knuckleInertia": {
+    "value": 0.9,
+    "unit": "kg m^2 per wheel",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%"
+   },
+   "armStiffness": {
+    "value": 120,
+    "unit": "N m/rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Driver's grip on the wheel"
+   },
+   "armDamping": {
+    "value": 6,
+    "unit": "N m s/rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%"
+   },
+   "armTorque": {
+    "value": 30,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Most torque the driver can apply at the rim"
+   }
+  },
+  "brake": {
+   "drumRadius": {
+    "value": 0.115,
+    "unit": "m",
+    "source": "PG",
+    "status": "measured",
+    "uncertainty": "±0.5%",
+    "note": "230 mm drums on all wheels; US cars had no front discs"
+   },
+   "masterDia": {
+    "value": 0.01905,
+    "unit": "m",
+    "source": "STF",
+    "status": "measured",
+    "uncertainty": "±1%"
+   },
+   "cylFront": {
+    "value": 0.02222,
+    "unit": "m",
+    "source": "PG",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "7/8 in"
+   },
+   "cylRear": {
+    "value": 0.01746,
+    "unit": "m",
+    "source": "STF",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "11/16 in"
+   },
+   "pedalRatio": {
+    "value": 5.5,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%"
+   },
+   "pedalForceMax": {
+    "value": 700,
+    "unit": "N",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Hard human push with one leg at full pedal input"
+   },
+   "hydraulicEff": {
+    "value": 0.92,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±5%",
+    "note": "Seal friction and return springs"
+   },
+   "mu0": {
+    "value": 0.36,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Cold moulded lining"
+   },
+   "shoeA": {
+    "value": 1.0,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Self-servo term: factor = b*(mu/(1-a*mu) + mu/(1+a*mu)), one leading and one trailing shoe"
+   },
+   "shoeB": {
+    "value": 2.45,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Gives a shoe factor near 2.0, normal for this layout"
+   },
+   "fadePerK": {
+    "value": 0.004,
+    "unit": "1/K",
+    "source": "RT67",
+    "status": "derived",
+    "uncertainty": "±30%",
+    "note": "Lining friction = mu0 / (1 + this x drum temperature rise). Fitted to R&T's 40% extra pedal effort over six 0.5 g stops with an assumed 30 s between stops, so that test is a calibration and not an independent check"
+   },
+   "drumMassFront": {
+    "value": 5.5,
+    "unit": "kg",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%"
+   },
+   "drumMassRear": {
+    "value": 6.0,
+    "unit": "kg",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%"
+   },
+   "drumCp": {
+    "value": 500,
+    "unit": "J/(kg K)",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±5%",
+    "note": "Cast iron"
+   },
+   "coolA": {
+    "value": 6.0,
+    "unit": "W/K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Cooling = A + B*speed"
+   },
+   "coolB": {
+    "value": 0.55,
+    "unit": "W s/(K m)",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%"
+   },
+   "lag": {
+    "value": 0.05,
+    "unit": "s",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Pressure build-up time constant"
+   },
+   "handbrakeTorque": {
+    "value": 480,
+    "unit": "N m per rear wheel",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Lever fully pulled, cold drums"
+   }
+  },
+  "aero": {
+   "area": {
+    "value": 1.821,
+    "unit": "m^2",
+    "source": "FORD60",
+    "status": "measured",
+    "uncertainty": "±2%",
+    "note": "19.6 sq ft; R&T gives 19.9"
+   },
+   "cd": {
+    "value": 0.48,
+    "unit": "-",
+    "source": "CC_CD",
+    "status": "measured",
+    "uncertainty": "±8%",
+    "note": "Ford's 1960 tunnel test gave 0.52"
+   },
+   "clFront": {
+    "value": 0.172,
+    "unit": "-",
+    "source": "FORD60",
+    "status": "derived",
+    "uncertainty": "±15%",
+    "note": "Lift/drag read from the plot at 82 mph: front 55 lb, rear 119 lb, drag 167 lb, times 0.52"
+   },
+   "clRear": {
+    "value": 0.371,
+    "unit": "-",
+    "source": "FORD60",
+    "status": "derived",
+    "uncertainty": "±15%",
+    "note": "as above"
+   },
+   "cySlope": {
+    "value": 2.0,
+    "unit": "1/rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Side force per radian of air slip angle; typical saloon. No Beetle figure found"
+   },
+   "cnSlope": {
+    "value": 0.65,
+    "unit": "1/rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Yaw moment about mid-wheelbase per radian, referred to wheelbase. Destabilising"
+   },
+   "clRoll": {
+    "value": 0.25,
+    "unit": "1/rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Roll moment per radian, referred to wheelbase"
+   },
+   "centreHeight": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Height at which drag acts"
+   },
+   "crossflow": {
+    "value": 0.6,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Extra side-force coefficient when the car travels sideways"
+   }
+  },
+  "engine": {
+   "displacement": {
+    "value": 0.001493,
+    "unit": "m^3",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "83 x 69 mm"
+   },
+   "rpmPoints": {
+    "value": [
+     0,
+     500,
+     1000,
+     1500,
+     2000,
+     2500,
+     3000,
+     3500,
+     4000,
+     4500,
+     5000,
+     5500,
+     6000
+    ],
+    "unit": "rev/min",
+    "source": "CALC",
+    "status": "derived",
+    "uncertainty": "-"
+   },
+   "torqueNet": {
+    "value": [
+     55,
+     72,
+     87,
+     96,
+     100,
+     98.6,
+     94.0,
+     87.2,
+     77.3,
+     64.5,
+     47,
+     26,
+     3
+    ],
+    "unit": "N m",
+    "source": "DEWIKI",
+    "status": "derived",
+    "uncertainty": "±3% at 2000 and 4000; ±6% between; ±15% above 4500 and below 1000",
+    "note": "DIN net full throttle at the flywheel. Anchored on the published 100 Nm at 2000 and 44 PS (77.3 Nm) at 4000; other points are a smooth estimated curve. US advertising figures of 53 hp at 4200 and 78 lb ft at 2600 are SAE gross and not used."
+   },
+   "venturiDia": {
+    "value": 0.026,
+    "unit": "m",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±8%",
+    "note": "Solex 30 PICT main venturi"
+   },
+   "throttleCd": {
+    "value": 0.85,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%"
+   },
+   "volEff": {
+    "value": 0.8,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±8%",
+    "note": "Used for manifold filling only; torque is tied to the published curve"
+   },
+   "manifoldVolume": {
+    "value": 0.0012,
+    "unit": "m^3",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%"
+   },
+   "residual": {
+    "value": 0.12,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Manifold pressure (fraction of ambient) at which gross torque reaches zero"
+   },
+   "fmep": {
+    "value": [
+     97000,
+     15000,
+     5000
+    ],
+    "unit": "Pa; per 1000 rpm; per (1000 rpm)^2",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Motoring friction for four-stroke car engines as recalled from Heywood (0.97 + 0.15N + 0.05N^2 bar)"
+   },
+   "fanTorque4000": {
+    "value": 4.8,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Cooling fan, about 2 kW at 4000 rpm, rising with speed squared"
+   },
+   "inertia": {
+    "value": 0.13,
+    "unit": "kg m^2",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Flywheel about 0.075, clutch cover 0.03, crank, fan and dynamo 0.025"
+   },
+   "idleRpm": {
+    "value": 850,
+    "unit": "rev/min",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±50 rpm",
+    "note": "Manual gearbox cars"
+   },
+   "fireLow": {
+    "value": 300,
+    "unit": "rev/min",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Below this the engine no longer fires by itself"
+   },
+   "fireFull": {
+    "value": 600,
+    "unit": "rev/min",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%"
+   },
+   "breakaway": {
+    "value": 32,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Turning torque to move a stopped engine (compression and friction)"
+   },
+   "starterStall": {
+    "value": 120,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "At the crank, 12 V starter"
+   },
+   "starterFree": {
+    "value": 260,
+    "unit": "rev/min",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Crank speed at which starter torque reaches zero"
+   },
+   "primeTurns": {
+    "value": 2.5,
+    "unit": "rev",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Turns before a warm engine fires"
+   },
+   "throttleClosed": {
+    "value": 0.12,
+    "unit": "rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Butterfly angle when closed"
+   },
+   "crankFire": {
+    "value": 0.8,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Combustion strength while still on the starter"
+   }
+  },
+  "drive": {
+   "gears": {
+    "value": [
+     3.8,
+     2.06,
+     1.26,
+     0.89
+    ],
+    "unit": "-",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Cross-check: TheSamba table"
+   },
+   "reverse": {
+    "value": 3.61,
+    "unit": "-",
+    "source": "SAMBA_G",
+    "status": "measured",
+    "uncertainty": "±2%",
+    "note": "A second table on the same page lists 3.88 for some years"
+   },
+   "final": {
+    "value": 4.125,
+    "unit": "-",
+    "source": "RT67",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "meshEff": {
+    "value": [
+     0.955,
+     0.955,
+     0.955,
+     0.955
+    ],
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±2%",
+    "note": "One gear pair plus spiral bevel final drive"
+   },
+   "spinDrag0": {
+    "value": 0.9,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Oil and bearing drag at the input shaft"
+   },
+   "spinDrag1": {
+    "value": 0.0035,
+    "unit": "N m s/rad",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%"
+   },
+   "inputInertia": {
+    "value": 0.0055,
+    "unit": "kg m^2",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Clutch disc and input shaft"
+   },
+   "clutchTorque": {
+    "value": 190,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "200 mm clutch, about 1.9 times engine torque"
+   },
+   "clutchBiteStart": {
+    "value": 0.72,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Pedal position (1 = floor) where the plates first touch as the pedal comes up"
+   },
+   "clutchBiteEnd": {
+    "value": 0.3,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±15%",
+    "note": "Pedal position where full clamp load is reached"
+   },
+   "clutchCurve": {
+    "value": 1.6,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Exponent of clamp load against travel (cushion springs)"
+   },
+   "synchroTorque": {
+    "value": 11,
+    "unit": "N m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±35%",
+    "note": "Baulk-ring torque at the input shaft with normal lever effort"
+   },
+   "leverOut": {
+    "value": 0.1,
+    "unit": "s",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Moving the lever out of gear"
+   },
+   "leverAcross": {
+    "value": 0.16,
+    "unit": "s",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Moving the lever to the next gate"
+   },
+   "crashSpeed": {
+    "value": 12,
+    "unit": "rad/s",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Largest speed difference at which unsynchronised reverse will engage"
+   }
+  },
+  "body": {
+   "friction": {
+    "value": 0.35,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Bodywork against wall or road"
+   },
+   "wallStiffness": {
+    "value": 5000000.0,
+    "unit": "N/m per point",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "n/a",
+    "note": "Numerical: a near-rigid wall. Crush of the car is not modelled, by request"
+   },
+   "roadStiffness": {
+    "value": 400000.0,
+    "unit": "N/m per point",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "n/a",
+    "note": "Numerical: roof or sill on the road after a rollover"
+   },
+   "rebound": {
+    "value": 0.02,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "n/a",
+    "note": "Fraction of contact force kept while separating, so impacts do not bounce"
+   },
+   "clearance": {
+    "value": 0.15,
+    "unit": "m",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Ground clearance under the floor pan"
+   }
+  },
+  "track": {
+   "width": {
+    "value": 4.0,
+    "unit": "m",
+    "source": "AUREL",
+    "status": "measured",
+    "uncertainty": "±5%",
+    "note": "Lane width"
+   },
+   "isoGd": {
+    "value": [
+     1.6e-05,
+     6.4e-05,
+     0.000256,
+     0.001024
+    ],
+    "unit": "m^3",
+    "source": "ISO",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Roughness of classes A, B, C, D at 0.1 cycle/m (geometric means)"
+   },
+   "isoBand": {
+    "value": [
+     0.011,
+     2.83
+    ],
+    "unit": "cycle/m",
+    "source": "ISO",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "isoLength": {
+    "value": 200,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "n/a",
+    "note": "Design choice"
+   },
+   "isoCoherence": {
+    "value": 4.0,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Left and right wheel tracks share long waves: coherence = exp(-this x waves per metre). The standard does not prescribe it"
+   },
+   "humpLength": {
+    "value": 3.7,
+    "unit": "m",
+    "source": "WATTS",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "humpHeight": {
+    "value": 0.1,
+    "unit": "m",
+    "source": "WATTS",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "humpLow": {
+    "value": 0.075,
+    "unit": "m",
+    "source": "TRL417",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "flatTop": {
+    "value": [
+     8.0,
+     1.0
+    ],
+    "unit": "m",
+    "source": "TRL417",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Total length, ramp length"
+   },
+   "washHeight": {
+    "value": 0.02,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Trough to crest"
+   },
+   "washLength": {
+    "value": 140,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "washWave": {
+    "value": [
+     2.0,
+     0.4
+    ],
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "derived",
+    "uncertainty": "±5%",
+    "note": "5 to 25 Hz at 36 km/h (10 m/s) gives waves from 2.0 m down to 0.4 m"
+   },
+   "holeLength": {
+    "value": [
+     0.7,
+     1.4
+    ],
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "holeDepth": {
+    "value": [
+     0.06,
+     0.1
+    ],
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "holeTrack": {
+    "value": 100,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "coverHeight": {
+    "value": 0.017,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Six covers"
+   },
+   "coverDia": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "Usual manhole size"
+   },
+   "twistHeight": {
+    "value": 0.2,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact",
+    "note": "Smooth twist blocks"
+   },
+   "twistPitch": {
+    "value": 8.5,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "twistLength": {
+    "value": 30,
+    "unit": "m",
+    "source": "TRANSP",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "twistShape": {
+    "value": 5.0,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±30%",
+    "note": "Length of each block; shape assumed to be one raised-cosine wave"
+   },
+   "paveLength": {
+    "value": 70,
+    "unit": "m",
+    "source": "AUREL",
+    "status": "measured",
+    "uncertainty": "exact"
+   },
+   "paveSett": {
+    "value": [
+     0.2,
+     0.13
+    ],
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±25%",
+    "note": "Granite sett, across x along"
+   },
+   "paveHeight": {
+    "value": 0.011,
+    "unit": "m",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Each sett sits up to this much above or below the mean"
+   }
+  },
+  "lights": {
+   "systemVoltage": {
+    "value": [
+     14.0,
+     12.1,
+     9.8
+    ],
+    "unit": "V",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±4%",
+    "note": "Charging, battery only, cranking"
+   },
+   "chargeRpm": {
+    "value": [
+     900,
+     1700
+    ],
+    "unit": "rev/min",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "The 1968 car has a dynamo and regulator (JB), so the lights dim at idle"
+   },
+   "designVoltage": {
+    "value": 12.8,
+    "unit": "V",
+    "source": "J1383",
+    "status": "measured",
+    "uncertainty": "±1%",
+    "note": "Test voltage for sealed beams"
+   },
+   "voltPower": {
+    "value": 3.4,
+    "unit": "-",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±5%",
+    "note": "Filament light output rises with about this power of voltage"
+   },
+   "filamentRise": {
+    "value": [
+     0.11,
+     0.05
+    ],
+    "unit": "s",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Warm-up time constants: headlamp, small bulbs"
+   },
+   "filamentFall": {
+    "value": [
+     0.08,
+     0.04
+    ],
+    "unit": "s",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%"
+   },
+   "headTemp": {
+    "value": 2900,
+    "unit": "K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±150 K",
+    "note": "Colour temperature of a non-halogen sealed beam; small bulbs about 2700 K"
+   },
+   "bulbTemp": {
+    "value": 2700,
+    "unit": "K",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±150 K"
+   },
+   "lowBeam": {
+    "value": [
+     [
+      14308,
+      -1.456,
+      1.257,
+      0.989,
+      1.293,
+      1.191,
+      2.994
+     ],
+     [
+      2294,
+      -2.861,
+      6.058,
+      2.549,
+      6.302,
+      14.901,
+      9.278
+     ],
+     [
+      101,
+      11.283,
+      1.831,
+      7.0,
+      12.0,
+      12.0,
+      15.677
+     ]
+    ],
+    "unit": "cd; deg up, right; widths up, down, left, right",
+    "source": "J1383",
+    "status": "derived",
+    "uncertainty": "±30%",
+    "note": "Each lamp, three smooth lobes fitted so that every point in the table lies inside its limits (checked by tests.js). Total 322 lm, plausible for a tungsten sealed beam"
+   },
+   "highBeam": {
+    "value": [
+     [
+      18685,
+      0.153,
+      -0.0,
+      0.502,
+      1.725,
+      3.536,
+      3.536
+     ],
+     [
+      2372,
+      1.446,
+      0.0,
+      2.0,
+      7.285,
+      11.926,
+      11.926
+     ],
+     [
+      128,
+      10.058,
+      0.0,
+      7.0,
+      7.336,
+      13.227,
+      13.227
+     ]
+    ],
+    "unit": "cd; deg up, right; widths up, down, left, right",
+    "source": "J1383",
+    "status": "derived",
+    "uncertainty": "±30%",
+    "note": "Each lamp, three smooth lobes fitted so that every point in the table lies inside its limits (checked by tests.js). Total 413 lm, plausible for a tungsten sealed beam"
+   },
+   "headWatts": {
+    "value": [
+     50,
+     40
+    ],
+    "unit": "W",
+    "source": "REC",
+    "status": "estimated",
+    "uncertainty": "±10%",
+    "note": "High and low filaments of the 12 V sealed beam"
+   },
+   "tail": {
+    "value": 8,
+    "unit": "cd",
+    "source": "UMTRI99",
+    "status": "derived",
+    "uncertainty": "±50%",
+    "note": "Red, each side; the rule allowed up to 15 cd"
+   },
+   "stop": {
+    "value": 110,
+    "unit": "cd",
+    "source": "UMTRI99",
+    "status": "derived",
+    "uncertainty": "±40%",
+    "note": "Red, each side; within 80-300 cd"
+   },
+   "rearTurn": {
+    "value": 110,
+    "unit": "cd",
+    "source": "UMTRI99",
+    "status": "derived",
+    "uncertainty": "±40%",
+    "note": "Red on US cars, own bulb at the top of the lens"
+   },
+   "frontTurn": {
+    "value": 250,
+    "unit": "cd",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Amber, on the front wings"
+   },
+   "park": {
+    "value": 6,
+    "unit": "cd",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Amber lens on the front wings, second filament"
+   },
+   "reverse": {
+    "value": 180,
+    "unit": "cd",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "White, each side, bottom of the rear lens"
+   },
+   "plate": {
+    "value": 3,
+    "unit": "cd",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%"
+   },
+   "flashRate": {
+    "value": 90,
+    "unit": "per minute",
+    "source": "CFR108",
+    "status": "derived",
+    "uncertainty": "±15%",
+    "note": "Middle of the legal 60 to 120"
+   },
+   "flashOn": {
+    "value": 0.5,
+    "unit": "-",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±20%",
+    "note": "Share of each cycle lit"
+   },
+   "stopPressure": {
+    "value": 300000.0,
+    "unit": "Pa",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "The brake light switches work from hydraulic pressure (JB)"
+   },
+   "cancelAngle": {
+    "value": 60,
+    "unit": "deg",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±40%",
+    "note": "Steering wheel must turn this far, then come back, to cancel the indicator"
+   },
+   "roadRL": {
+    "value": 0.012,
+    "unit": "cd/m^2/lx",
+    "source": "EST",
+    "status": "estimated",
+    "uncertainty": "±50%",
+    "note": "Light the asphalt sends back toward the car per lux of headlight. Figures for bare road were not found; painted lines are 0.17-0.30"
+   },
+   "paintRL": {
+    "value": 0.18,
+    "unit": "cd/m^2/lx",
+    "source": "RL",
+    "status": "measured",
+    "uncertainty": "±25%",
+    "note": "White paint"
+   }
+  }
+ },
+ "references": {
+  "note": "Reference figures used by the automated tests. Not read by the physics.",
+  "RT67": {
+   "source": "Road & Track, February 1967, 'VW 1500' road test pp.36-37 (1967 US 1500 swing-axle sedan). Page scans: curbsideclassic.com/wp-content/uploads/2021/09/vw-1.jpeg and vw-2.jpeg. Read directly from the scan.",
+   "testWeight_kg": 983.3,
+   "testWeight_note": "40.9 lb/hp x 53 hp = 2168 lb. Tests that use this reference run at this weight.",
+   "t30": 5.7,
+   "t40": 9.4,
+   "t50": 14.8,
+   "t60": 22.5,
+   "t70": 35.5,
+   "d100ft": 4.0,
+   "d250ft": 7.3,
+   "d500ft": 11.7,
+   "d1000ft": 18.2,
+   "quarter_s": 21.7,
+   "quarter_mph": 59,
+   "top_mph": 78,
+   "shift_mph": [
+    20,
+    38,
+    58
+   ],
+   "shift_note": "Read from the acceleration graph",
+   "brake_g": 0.81,
+   "brake_from_mph": 80,
+   "fade_pct": 40,
+   "coast": [
+    [
+     0,
+     79.7
+    ],
+    [
+     5,
+     73.6
+    ],
+    [
+     10,
+     68.0
+    ],
+    [
+     15,
+     62.9
+    ],
+    [
+     20,
+     58.2
+    ],
+    [
+     25,
+     53.7
+    ],
+    [
+     30,
+     49.5
+    ],
+    [
+     35,
+     45.0
+    ],
+    [
+     40,
+     40.7
+    ]
+   ],
+   "coast_note": "[s, mph] digitised from the 'Coasting' line, ±0.5 mph"
+  },
+  "CD67": {
+   "source": "Car and Driver 1967 Beetle 1500, quoted by zeroto60times.com, zerosixtytimes.com and Curbside Classic comments; original page not seen",
+   "t60": 17.4,
+   "quarter_s": 20.4
+  },
+  "TRL417": {
+   "source": "TRL Report 417 (trl.co.uk): 75 mm humps, 3.7 m sinusoidal and round-top, 8 m flat-top with 1 m ramps",
+   "note": "Peak upward g at a front passenger's lap, mean of three 1990s cars (Fiesta, Escort, Mondeo). Not a Beetle: context only",
+   "mph": [
+    10,
+    15,
+    20,
+    25,
+    30
+   ],
+   "roundTop": [
+    0.2,
+    0.23,
+    0.4,
+    0.4,
+    0.46
+   ],
+   "sinusoidal": [
+    0.23,
+    0.24,
+    0.35,
+    0.41,
+    0.46
+   ],
+   "flatTop": [
+    0.27,
+    0.35,
+    0.45,
+    0.63,
+    0.86
+   ]
+  },
+  "J1383": {
+   "source": "SAE J1383 (1985), law.resource.org/pub/us/cfr/ibr/005/sae.j1383.1985.html, Tables 1-3: photometric figures for 7 in two-lamp sealed beams of the SAE J579c type. The 1968 car used the earlier J579a; no 1968 beam measurement was found.",
+   "note": "[deg up, deg right, min cd, max cd (0 = no limit)]",
+   "low": [
+    [
+     1.5,
+     1,
+     0,
+     1600
+    ],
+    [
+     1.5,
+     8,
+     0,
+     1600
+    ],
+    [
+     1,
+     -1.5,
+     0,
+     900
+    ],
+    [
+     1,
+     -6,
+     0,
+     900
+    ],
+    [
+     0.5,
+     -1.5,
+     0,
+     1100
+    ],
+    [
+     0.5,
+     -6,
+     0,
+     1100
+    ],
+    [
+     0.5,
+     1,
+     0,
+     3100
+    ],
+    [
+     0.5,
+     2,
+     0,
+     3100
+    ],
+    [
+     0.5,
+     3,
+     0,
+     3100
+    ],
+    [
+     0,
+     2,
+     4000,
+     10000
+    ],
+    [
+     -0.5,
+     -1.5,
+     0,
+     3000
+    ],
+    [
+     -0.5,
+     -6,
+     0,
+     3000
+    ],
+    [
+     -0.5,
+     1.5,
+     8000,
+     20000
+    ],
+    [
+     -0.5,
+     4,
+     5000,
+     0
+    ],
+    [
+     -1,
+     0,
+     6000,
+     15000
+    ],
+    [
+     -1,
+     -6,
+     750,
+     0
+    ],
+    [
+     -1.5,
+     -9,
+     750,
+     0
+    ],
+    [
+     -1.5,
+     9,
+     750,
+     0
+    ],
+    [
+     -1.5,
+     2,
+     15000,
+     0
+    ],
+    [
+     -2,
+     -15,
+     700,
+     0
+    ],
+    [
+     -2,
+     15,
+     700,
+     0
+    ],
+    [
+     -4,
+     4,
+     0,
+     12500
+    ],
+    [
+     10,
+     0,
+     0,
+     175
+    ],
+    [
+     20,
+     0,
+     0,
+     175
+    ]
+   ],
+   "high": [
+    [
+     2,
+     0,
+     1000,
+     0
+    ],
+    [
+     1,
+     3,
+     2000,
+     0
+    ],
+    [
+     1,
+     -3,
+     2000,
+     0
+    ],
+    [
+     0,
+     0,
+     20000,
+     75000
+    ],
+    [
+     0,
+     3,
+     10000,
+     0
+    ],
+    [
+     0,
+     -3,
+     10000,
+     0
+    ],
+    [
+     0,
+     6,
+     3250,
+     0
+    ],
+    [
+     0,
+     -6,
+     3250,
+     0
+    ],
+    [
+     0,
+     9,
+     1500,
+     0
+    ],
+    [
+     0,
+     -9,
+     1500,
+     0
+    ],
+    [
+     0,
+     12,
+     750,
+     0
+    ],
+    [
+     0,
+     -12,
+     750,
+     0
+    ],
+    [
+     -1.5,
+     0,
+     5000,
+     0
+    ],
+    [
+     -1.5,
+     9,
+     1500,
+     0
+    ],
+    [
+     -1.5,
+     -9,
+     1500,
+     0
+    ],
+    [
+     -2.5,
+     0,
+     2500,
+     0
+    ],
+    [
+     -2.5,
+     12,
+     750,
+     0
+    ],
+    [
+     -2.5,
+     -12,
+     750,
+     0
+    ],
+    [
+     -4,
+     0,
+     0,
+     7000
+    ]
+   ]
+  },
+  "KAEFER": {
+   "source": "auto-wiki.org and motorimdetail.de, Käfer 1500 44 PS (secondary)",
+   "t100kmh": 23.0,
+   "top_kmh": 128
+  }
+ }
+}

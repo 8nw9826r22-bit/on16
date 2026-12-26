@@ -1,0 +1,1 @@
+{"name":"beetle-huayra-simulator","version":"4.0.0","private":true,"type":"module","scripts":{"test":"node tests.js && node tests-huayra.js"}}
